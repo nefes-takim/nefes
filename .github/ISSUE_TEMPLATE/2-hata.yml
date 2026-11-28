@@ -1,0 +1,49 @@
+name: Hata
+description: Uygulamada bir şey yanlış çalışıyor
+title: "Hata: "
+labels: ["hata"]
+body:
+  - type: textarea
+    id: ne-oldu
+    attributes:
+      label: Ne oldu?
+    validations:
+      required: true
+  - type: textarea
+    id: adimlar
+    attributes:
+      label: Nasıl tekrar edilir?
+      description: Başka biri aynı hatayı görebilsin diye adım adım yaz.
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: beklenen
+    attributes:
+      label: Ne olmalıydı?
+    validations:
+      required: true
+  - type: dropdown
+    id: alan
+    attributes:
+      label: Hangi bölümde?
+      options:
+        - "Giriş / kayıt / onboarding / profil / kayma (Çift 1)"
+        - "Ana sayfa / istatistik / sağlık / tasarruf (Çift 2)"
+        - "Kriz / nefes / rozetler / bildirim (Çift 3)"
+        - Bilmiyorum
+    validations:
+      required: true
+  - type: input
+    id: cihaz
+    attributes:
+      label: Cihaz ve Android sürümü
+      placeholder: "Samsung A54, Android 15 / Emülatör Pixel 8"
+  - type: textarea
+    id: ekran
+    attributes:
+      label: Ekran görüntüsü veya hata mesajı
+      description: Görseli buraya sürükleyip bırakabilirsin.

@@ -1,0 +1,3 @@
+# Satır sonlarını Git yönetsin. Böylece Windows (CRLF) ve Mac (LF) farkı
+# yüzünden "dosyanın tamamı değişti" gibi görünen sahte farklar çıkmaz.
+* text=auto

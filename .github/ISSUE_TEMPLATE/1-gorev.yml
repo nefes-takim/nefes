@@ -1,0 +1,51 @@
+name: Görev
+description: Yapılacak bir iş (özellik, ekran, doküman, düzenleme)
+title: "[ID] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Bir Issue = bir branch = bir PR.** Başlığa `GOREVLER.md`'deki ID'yi yaz (ör. `[C2] Nefes egzersizi`).
+        Listede olmayan bir işse ID yerine kısa bir başlık yeterli. Açtıktan sonra sağdan kendini **Assignee** yap ve çiftinin etiketini ekle.
+  - type: dropdown
+    id: cift
+    attributes:
+      label: Çift
+      options:
+        - "Çift 1: Hesap & Altyapı"
+        - "Çift 2: Ana Sayfa & İstatistik"
+        - "Çift 3: Motivasyon & Kriz"
+        - Ortak
+    validations:
+      required: true
+  - type: textarea
+    id: aciklama
+    attributes:
+      label: Ne yapılacak?
+      description: Bir yabancı okuyunca anlayacak kadar açık yaz.
+    validations:
+      required: true
+  - type: textarea
+    id: kriter
+    attributes:
+      label: Ne zaman bitmiş sayılır?
+      description: Kontrol edilebilir maddeler yaz. Review yapan kişi bunlara bakacak.
+      value: |
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+  - type: dropdown
+    id: boyut
+    attributes:
+      label: Boyut
+      options:
+        - "S (2-3 saat)"
+        - "M (5-6 saat)"
+        - "L (9-10 saat), mümkünse ikiye böl"
+  - type: input
+    id: bekler
+    attributes:
+      label: Bekler
+      description: Bu iş başlamadan önce bitmesi gereken Issue varsa numarasını yaz.
+      placeholder: "#12"

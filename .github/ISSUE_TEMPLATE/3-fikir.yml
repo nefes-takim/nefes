@@ -1,0 +1,19 @@
+name: 2. sürüm fikri
+description: Güzel bir fikir ama ilk sürüm bitene kadar dokunmuyoruz
+title: "Fikir: "
+labels: ["2. sürüm"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fikri kaybetmemek için buraya yaz. **İlk sürüm bitene kadar bu Issue üzerinde çalışılmaz.**
+  - type: textarea
+    id: fikir
+    attributes:
+      label: Fikir ne?
+    validations:
+      required: true
+  - type: textarea
+    id: neden
+    attributes:
+      label: Kullanıcıya ne faydası olur?
