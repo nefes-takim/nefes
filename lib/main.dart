@@ -8,8 +8,6 @@ Future<void> main() async {
   // Firebase, runApp'ten önce başlatılmalı. Bunun için Flutter'ın
   // motorunun hazır olduğundan emin oluyoruz.
   WidgetsFlutterBinding.ensureInitialized();
-  await Firebase.initializeApp(
-    options: DefaultFirebaseOptions.currentPlatform,
-  );
+  await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
   runApp(const NefesApp());
 }
