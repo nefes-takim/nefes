@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
+import 'ana_iskelet.dart';
 import 'core/tema.dart';
 import 'services/auth_service.dart';
 import 'services/bildirim_service.dart';
@@ -31,10 +32,9 @@ class NefesApp extends StatelessWidget {
       child: MaterialApp(
         title: 'Nefes',
         debugShowCheckedModeBanner: false,
-        // B1: tema core/tema.dart'tan gelecek.
         theme: Tema.acik,
-        // A3: alt menülü ana iskelet buraya gelecek.
-        home: const Scaffold(body: Center(child: Text('Nefes'))),
+        // A5: giriş yapılmamışsa önce giriş ekranı gösterilecek.
+        home: const AnaIskelet(),
       ),
     );
   }
