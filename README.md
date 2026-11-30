@@ -19,7 +19,7 @@ Flutter ile yazılıyor (Android ve iOS), veriler Firebase'de tutuluyor.
 |------|------|---------------|--------|
 | Burak | Çift 1: Hesap & Altyapı | Proje lideri, repo yöneticisi | @Buraks06-prog |
 |  | Çift 1: Hesap & Altyapı | Firebase sorumlusu | @... |
-|  | Çift 2: Ana Sayfa & İstatistik | Tasarım sorumlusu | @... |
+| Cansu | Çift 2: Ana Sayfa & İstatistik | Tasarım sorumlusu | @cansudorduncu |
 |  | Çift 2: Ana Sayfa & İstatistik | Test sorumlusu | @... |
 |  | Çift 3: Motivasyon & Kriz | İçerik sorumlusu | @... |
 |  | Çift 3: Motivasyon & Kriz | Doküman & sunum sorumlusu | @... |
