@@ -1,32 +1,38 @@
 class Hesaplamalar {
-  /// Bırakma tarihinden bu yana geçen süre
-  static Duration gecenSureyiHesapla(DateTime birakmaTarihi, DateTime simdikiZaman) {
-    return simdikiZaman.difference(birakmaTarihi);
+  // Gecen süreyi hesapla (Duration döndürür)
+  static Duration gecenSureyiHesapla(DateTime birakma, DateTime simdi) {
+    if (birakma.isAfter(simdi)) {
+      return Duration.zero;
+    }
+    return simdi.difference(birakma);
   }
 
-  /// Geçen süreyi küsuratlı gün cinsinden verir (örn: 3.5 gün)
-  static double gecenGunuHesapla(Duration gecenSure) {
-    return gecenSure.inHours / 24.0;
+  // Gecen günü hesapla (Ondalıklı gün olarak double döndürür)
+  static double gecenGunuHesapla(Duration sure) {
+    return sure.inMinutes / (24 * 60);
   }
 
-  /// İçilmeyen toplam sigara sayısı (aşağı yuvarlanır)
-  static int icilmeyenSigaraHesapla(double gecenGun, int gunlukSigara) {
-    return (gecenGun * gunlukSigara).floor();
+  // İçilmeyen sigara adedini hesapla
+  static double icilmeyenSigaraHesapla(double gun, double gunlukSigara) {
+    return gun * gunlukSigara;
   }
 
-  /// Tek bir sigaranın maliyeti
-  static double sigaraBasinaFiyatHesapla(double paketFiyati, int paketAdedi) {
-    if (paketAdedi <= 0) return 0.0;
+  // Sigara başına fiyat hesapla
+  static double sigaraBasinaFiyatHesapla(double paketFiyati, double paketAdedi) {
+    if (paketAdedi <= 0) {
+      return 0.0;
+    }
     return paketFiyati / paketAdedi;
   }
 
-  /// Toplam biriken para
-  static double birikenParaHesapla(int icilmeyenSigara, double sigaraBasinaFiyat) {
+  // Biriken para hesapla
+  static double birikenParaHesapla(double icilmeyenSigara, double sigaraBasinaFiyat) {
     return icilmeyenSigara * sigaraBasinaFiyat;
   }
 
-  /// Sigara içmeyerek kazanılan/harcanmayan zaman (1 sigara ≈ 5 dakika)
-  static Duration harcanmayanZamanHesapla(int icilmeyenSigara) {
-    return Duration(minutes: icilmeyenSigara * 5);
+  // Harcanmayan zaman hesapla (Her sigara için ortalama süre varsayımı)
+  static Duration harcanmayanZamanHesapla(double icilmeyenSigara) {
+    // Her sigara için 5 dakika varsayalım (örnek kalıp)
+    return Duration(minutes: (icilmeyenSigara * 5).round());
   }
 }
