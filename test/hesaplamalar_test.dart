@@ -48,7 +48,7 @@ void main() {
 
     test('kesirli sonuç durumu', () {
       final sonuc = Hesaplamalar.icilmeyenSigaraHesapla(1.24, 10);
-      expect(sonuc, 12.4);
+      expect(sonuc, 12);
     });
   });
 

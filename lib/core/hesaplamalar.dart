@@ -1,3 +1,5 @@
+import 'package:nefes/core/sabitler.dart';
+
 class Hesaplamalar {
   // Gecen süreyi hesapla (Duration döndürür)
   static Duration gecenSureyiHesapla(DateTime birakma, DateTime simdi) {
@@ -13,12 +15,12 @@ class Hesaplamalar {
   }
 
   // İçilmeyen sigara adedini hesapla
-  static double icilmeyenSigaraHesapla(double gun, double gunlukSigara) {
-    return gun * gunlukSigara;
+  static int icilmeyenSigaraHesapla(double gun, int gunlukSigara) {
+    return (gun * gunlukSigara).floor();
   }
 
   // Sigara başına fiyat hesapla
-  static double sigaraBasinaFiyatHesapla(double paketFiyati, double paketAdedi) {
+  static double sigaraBasinaFiyatHesapla(double paketFiyati, int paketAdedi) {
     if (paketAdedi <= 0) {
       return 0.0;
     }
@@ -26,13 +28,15 @@ class Hesaplamalar {
   }
 
   // Biriken para hesapla
-  static double birikenParaHesapla(double icilmeyenSigara, double sigaraBasinaFiyat) {
+  static double birikenParaHesapla(
+    int icilmeyenSigara,
+    double sigaraBasinaFiyat,
+  ) {
     return icilmeyenSigara * sigaraBasinaFiyat;
   }
 
   // Harcanmayan zaman hesapla (Her sigara için ortalama süre varsayımı)
-  static Duration harcanmayanZamanHesapla(double icilmeyenSigara) {
-    // Her sigara için 5 dakika varsayalım (örnek kalıp)
-    return Duration(minutes: (icilmeyenSigara * 5).round());
+  static Duration harcanmayanZamanHesapla(int icilmeyenSigara) {
+    return Duration(minutes: icilmeyenSigara * sigaraBasinaDakika);
   }
 }
