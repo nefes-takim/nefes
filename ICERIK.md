@@ -52,7 +52,9 @@ Kriz ekranında rastgele biri gösterilir. Hepsi kısa ve hemen yapılabilir ols
 - Dün atlattığın krizi hatırla. Bugün de atlatırsın.
 - Kayma olduysa dünya yıkılmadı. Önemli olan devam etmek.
 - Ciğerlerin her gün biraz daha iyileşiyor.
-
+- İlk haftalar en zorudur, şu an en değerli adımı atıyorsun.
+- Bir nefes al ve ne kadar yol katettiğini fark et. Gurur duymalısın.
+- Bugün kendine yaptığın en büyük iyilik sigarasız kalmak.
 *(Ekip istediği kadar ekleyebilir. Hiçbir mesaj suçlayıcı ya da korkutucu olmasın.)*
 
 ---
