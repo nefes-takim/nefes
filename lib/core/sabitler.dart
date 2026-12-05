@@ -1,0 +1,1 @@
+const sigaraBasinaDakika = 5;
